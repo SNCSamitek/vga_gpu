@@ -1,0 +1,1 @@
+"tb" -debug "typical" -s "sim_snap" 

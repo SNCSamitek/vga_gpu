@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Sam/Documents/Projects/uart_verilog/rtl/uart.sv" into library work
+INFO: [VRFC 10-311] analyzing module uart
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Sam/Documents/Projects/uart_verilog/tb/tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb
