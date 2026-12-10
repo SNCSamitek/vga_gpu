@@ -1,1 +1,1 @@
-"tb" -debug "typical" -s "sim_snap" 
+"uart_tb" -debug "typical" -s "sim_snap" 

@@ -1,35 +1,13 @@
-module memory(input logic[7:0] byte);
+module memory(
+    input logic clk, rst, write_en,
+    input logic[7:0] pointer, in_byte
+    output logic[7:0] out_byte);
 
-
-logic[255:0][7:0] data;
-logic[7:0] pointer;
-
-always_ff @(posedge clk or posedge rst) begin
-    if(rst) begin
-        in_uart <= 0;
-        pointer <= 2'h00;
-    end
-    else if(clk_div) begin
-        if(uart_start) in_uart <= 1;
-        else if(uart_end) begin 
-            in_uart <= 0;
-            pointer <= pointer + 1;
-        end
-    end
-end
+logic [7:0] data[256];
 
 always_ff @(posedge clk or posedge rst) begin
-    if(rst) begin
-        uart_counter <= 0;
-        pointer <= 0;
-        data <= '0;
-    end
-    else if(clk_div) begin
-        if(in_uart) begin
-            uart_counter <= uart_counter + 1;
-
-        end
-    end
+    if(write_en) data[pointer] <= in_byte;
+    else out_byte <= data[pointer];
 end
 
 endmodule

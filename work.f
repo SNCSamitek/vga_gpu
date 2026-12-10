@@ -1,2 +1,2 @@
 ../rtl/uart.sv
-../tb/tb.sv
+../tb/uart_tb.sv

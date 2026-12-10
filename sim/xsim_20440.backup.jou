@@ -3,8 +3,8 @@
 # SW Build 6403652 on Thu Mar 19 19:48:24 GMT 2026
 # IP Build 6403511 on Thu Mar 19 12:41:45 MDT 2026
 # SharedData Build 6403650 on Thu Mar 19 14:02:13 MDT 2026
-# Start of session at: Mon Nov 30 08:42:46 2026
-# Process ID         : 19604
+# Start of session at: Mon Nov 30 09:12:37 2026
+# Process ID         : 20440
 # Current directory  : C:/Users/Sam/Documents/Projects/uart_verilog/sim
 # Command line       : xsim.exe -source {xsim.dir/sim_snap/xsim_script.tcl}
 # Log file           : C:/Users/Sam/Documents/Projects/uart_verilog/sim/xsim.log
@@ -19,12 +19,9 @@
 # Host memory        : 8295 MB
 # Swap memory        : 6174 MB
 # Total Virtual      : 14469 MB
-# Available Virtual  : 4673 MB
+# Available Virtual  : 4623 MB
 #-----------------------------------------------------------
 start_gui
 source xsim.dir/sim_snap/xsim_script.tcl
-add_wave {{/tb/clk}} {{/tb/rst}} {{/tb/rx}} 
-current_wave_config {Untitled 1}
-add_wave {{/tb/test_tx/mem}} 
-run 500ns
+run 25620ns
 close_sim
