@@ -1,4 +1,4 @@
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Sam/Documents/Projects/vga_gpu/rtl/uart.sv" into library work
-INFO: [VRFC 10-311] analyzing module uart
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Sam/Documents/Projects/vga_gpu/tb/uart_tb.sv" into library work
-INFO: [VRFC 10-311] analyzing module uart_tb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Sam/Documents/Projects/vga_gpu/rtl/rasterizer.sv" into library work
+INFO: [VRFC 10-311] analyzing module rasterizer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/Sam/Documents/Projects/vga_gpu/tb/rasterizer_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module rasterizer_tb

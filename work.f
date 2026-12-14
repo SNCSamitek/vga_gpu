@@ -1,2 +1,2 @@
-../rtl/uart.sv
-../tb/uart_tb.sv
+../rtl/rasterizer.sv
+../tb/rasterizer_tb.sv

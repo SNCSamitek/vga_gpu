@@ -4,6 +4,9 @@ module vga_display(
 	output logic[5:0] red, green, blue
 );
 
+triangle_t trig = '0;
+always_ff @(posedge clk) if(trig_done) trig <= i_trig;
+
 logic[15:0] hcount, vcount;
 
 logic pix_en;

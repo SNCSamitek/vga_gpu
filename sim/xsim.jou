@@ -3,8 +3,8 @@
 # SW Build 6403652 on Thu Mar 19 19:48:24 GMT 2026
 # IP Build 6403511 on Thu Mar 19 12:41:45 MDT 2026
 # SharedData Build 6403650 on Thu Mar 19 14:02:13 MDT 2026
-# Start of session at: Wed Dec  9 19:23:53 2026
-# Process ID         : 7200
+# Start of session at: Mon Dec 14 12:01:51 2026
+# Process ID         : 14404
 # Current directory  : C:/Users/Sam/Documents/Projects/vga_gpu/sim
 # Command line       : xsim.exe -source {xsim.dir/sim_snap/xsim_script.tcl}
 # Log file           : C:/Users/Sam/Documents/Projects/vga_gpu/sim/xsim.log
@@ -19,9 +19,10 @@
 # Host memory        : 8295 MB
 # Swap memory        : 8321 MB
 # Total Virtual      : 16616 MB
-# Available Virtual  : 5539 MB
+# Available Virtual  : 5107 MB
 #-----------------------------------------------------------
 start_gui
 source xsim.dir/sim_snap/xsim_script.tcl
-add_wave {{/uart_tb/clk}} {{/uart_tb/rst}} {{/uart_tb/rx}} {{/uart_tb/is_valid}} {{/uart_tb/byte_out}} {{/uart_tb/sent}} 
+add_wave {{/rasterizer_tb/clk}} {{/rasterizer_tb/write_done}} {{/rasterizer_tb/i_trig}} {{/rasterizer_tb/hcount}} {{/rasterizer_tb/h_address}} {{/rasterizer_tb/vcount}} {{/rasterizer_tb/v_address}} {{/rasterizer_tb/vga_colour}} 
 run all
+close_sim
