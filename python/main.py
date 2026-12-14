@@ -4,10 +4,13 @@ from triangle import Triangle
 import numpy as np
 
 NUM_OF_TRIANGLES = 15
+random.seed(42)
 
-def init_command(command):
-    arr = np.array([command], dtype='uint8')
-    return arr
+def initCommand(case='none'):
+    match case.lower():
+        case 'draw': return b'\xDD'
+        case 'clear': return b'\xCC'
+        case _: return b'\x00'
 
 triangles = []
 
@@ -19,11 +22,10 @@ for _ in range(NUM_OF_TRIANGLES):
     triangles.append(triangle)
     print(triangle)
 
-ser = serial.Serial('COM3', 115200)
+ser = serial.Serial('COM6', 115200)
 
 if(ser.is_open):
-    com_pack = init_command(1)
-    ser.write(com_pack.tobytes())
+    ser.write(initCommand('none'))
 
     for triangle in triangles:
         ser.write(triangle.get_bytes())
