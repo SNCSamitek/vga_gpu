@@ -1,0 +1,4 @@
+# This is where I would put Vivado project files and constraint files.
+
+## For this Gpu project, so far, I have a memory display unit.
+## It displays the contents of memory in binary using xdc

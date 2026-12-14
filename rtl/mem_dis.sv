@@ -3,7 +3,7 @@ module mem_dis(
     output logic[7:0] mem_dis_out
 );
 
-localparam int DEPTH = 195;
+localparam int DEPTH = 196;
 
 //writing
 logic[7:0] write_pointer, byte_uart;
