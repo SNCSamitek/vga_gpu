@@ -1,9 +1,7 @@
-typedef struct packed{logic signed[15:0] x, y;} point_t;
-typedef struct packed{point_t a, b, c; logic[7:0] colour;} triangle_t;
-
-module rasterizer(
+module rasterizer import types_pkg::*;
+(
     input logic clk,
-    input triangle_t i_trig,
+    input triangle_t trig,
 
     output logic[9:0] h_address, v_address,
     output logic beamInTriangle
@@ -20,9 +18,7 @@ logic signed[35:0] d;
 
 point_t p;
 assign p = '{x: xcount, y: ycount};
-
 logic[2:0] same;
-logic beamInTriangle;
 
 always_ff @(posedge clk) begin
     d <= (trig.b.y - trig.c.y) * (trig.a.x - trig.c.x) + (trig.c.x - trig.b.x) * (trig.a.y - trig.c.y);

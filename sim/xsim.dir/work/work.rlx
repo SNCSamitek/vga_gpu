@@ -2,5 +2,7 @@
 2020.2
 Mar 19 2026
 19:50:51
-C:/Users/Sam/Documents/Projects/vga_gpu/rtl/rasterizer.sv,1797277916,systemVerilog,C:/Users/Sam/Documents/Projects/vga_gpu/tb/rasterizer_tb.sv,C:/Users/Sam/Documents/Projects/vga_gpu/tb/rasterizer_tb.sv,,$unit_rasterizer_sv_505278907;rasterizer,,,,,,,,
-C:/Users/Sam/Documents/Projects/vga_gpu/tb/rasterizer_tb.sv,1797278503,systemVerilog,,,,rasterizer_tb,,,,,,,,
+C:/Users/Sam/Documents/Projects/vga_gpu/rtl/rasterizer.sv,1797287942,systemVerilog,,C:/Users/Sam/Documents/Projects/vga_gpu/tb/rasterizer_tb.sv,,rasterizer,,,,,,,,
+C:/Users/Sam/Documents/Projects/vga_gpu/rtl/sweeper.sv,1797288435,systemVerilog,,C:/Users/Sam/Documents/Projects/vga_gpu/rtl/rasterizer.sv,,sweeper,,,,,,,,
+C:/Users/Sam/Documents/Projects/vga_gpu/rtl/types_pkg.sv,1797287501,systemVerilog,C:/Users/Sam/Documents/Projects/vga_gpu/rtl/rasterizer.sv;C:/Users/Sam/Documents/Projects/vga_gpu/rtl/sweeper.sv;C:/Users/Sam/Documents/Projects/vga_gpu/tb/rasterizer_tb.sv,C:/Users/Sam/Documents/Projects/vga_gpu/rtl/sweeper.sv,,types_pkg,,,,,,,,
+C:/Users/Sam/Documents/Projects/vga_gpu/tb/rasterizer_tb.sv,1797288083,systemVerilog,,,,rasterizer_tb,,,,,,,,

@@ -1,7 +1,8 @@
-module sweeper(
+module sweeper import types_pkg::*;
+(
     input logic clk,
     input triangle_t trig,
-    output logic[9:0] xcount, ycount
+    output logic[9:0] xcount = '0, ycount = '0
 );
 
 function automatic logic[9:0] maxOrMin3(
