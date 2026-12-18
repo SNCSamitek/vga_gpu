@@ -1,39 +1,45 @@
-module vga_display(
-	input logic clk, rst,
+module vga_display import types_pkg::*;(
+	input logic clk, rst, rx,
 	output logic hsync, vsync,
-	output logic[5:0] red, green, blue
+	output logic[3:0] red, green, blue
 );
 
-triangle_t trig = '0;
-always_ff @(posedge clk) if(trig_done) trig <= i_trig;
+localparam int WIDTH = 640;
+localparam int HEIGHT = 480;
 
-logic[15:0] hcount, vcount;
+triangle_t trig;
+logic[7:0] command;
+logic is_new_trig;
+vertex_out vertexBuffer(
+	.clk(clk), .rst(rst), 
+	.rx(rx), .out_trig(trig), .out_command(command), .is_valid(is_new_trig)
+);
 
-logic pix_en;
-logic[2:0] slower;
+logic[9:0] h_address, v_address;
+logic beamInTriangle, done_rasterizing;
 
-//assuming 100MHz fpga clock
-always_ff @(posedge clk) slower <= slower + 1;
-assign pix_en = (slower == 2'b11);
+logic start;
+assign start = is_new_trig && (command != 8'h3A);
 
+rasterizer rasterizer_one(
+	.clk(clk), .trig(trig), .is_new_trig(start),
+	.h_address(h_address), .v_address(v_address), 
+	.beamInTriangle((beamInTriangle), .done_rasterizing(done_rasterizing))
+);
 
-always_comb begin
-	hsync = ~if(hcount >= 656 && hcount < 752);
-	vsync = ~if(vcount >= 490 && vcount < 492);
-end
+//vga_beam + hsync/vsync
+logic[9:0] hcount, vcount;
+sync sync_one(
+	.clk(clk), .rst(rst), 
+	.hcount(hcount), .vcount(vcount), .hsync(hsync), .vsync(vsync)
+);
 
-always_ff @(posedge vga_clk or negedge rst) begin
-	if(rst == 1) begin 
-		hcount <= 0; vcount <= 0;
-	end
-	else if(pix_en) begin
-		if(hcount < 800) hcount <= hcount + 1;
-		else begin
-			hcount <= 0;
-			if(vcount < 525) vcount <= vcount + 1;
-			else vcount <= 0;
-		end
-	end
-end
+framebuffer #(.WIDTH(WIDTH), .HEIGHT(HEIGHT)) framebuffer(
+	.clk(clk), .done_rasterizing(done_rasterizing), .beamInTriangle(beamInTriangle),
+	.hcount(hcount), .vcount(vcount),
+	.h_address(h_address), .v_address(v_address),
+	.command(command), .colour(trig.colour[3:0]),
+	.red(red), .green(green), .blue(blue)
+);
 
 endmodule

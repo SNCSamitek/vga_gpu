@@ -1,1 +1,1 @@
-"rasterizer_tb" -debug "typical" -s "sim_snap" 
+"vertex_out_tb" -debug "typical" -s "sim_snap" 

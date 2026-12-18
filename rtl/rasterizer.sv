@@ -1,14 +1,23 @@
 module rasterizer import types_pkg::*;
 (
-    input logic clk,
+    input logic clk, is_new_trig,
     input triangle_t trig,
 
     output logic[9:0] h_address, v_address,
-    output logic beamInTriangle
+    output logic beamInTriangle, done_rasterizing
 );
 
 logic[9:0] xcount, ycount;
-sweeper sweeper(.trig(trig), .clk(clk), .xcount(xcount), .ycount(ycount));
+
+logic sweep_done;                        // goes to .done_sweeping(sweep_done)
+initial done_rasterizing = 1;
+always_ff @(posedge clk) done_rasterizing <= sweep_done;
+
+sweeper sweeper(
+    .trig(trig), .clk(clk), .is_new_trig(is_new_trig),
+    .xcount(xcount), .ycount(ycount), .done_sweeping(sweep_done)
+);
+
 
 always_ff @(posedge clk) {h_address, v_address} <= {xcount, ycount};
 

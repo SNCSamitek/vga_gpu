@@ -1,12 +1,12 @@
 module rasterizer_tb import types_pkg::*;();
-logic clk, beamInTriangle;
+logic clk, beamInTriangle, is_new_trig, done_rasterizing;
 triangle_t trig;
 logic [9:0] h_address, v_address;
 
 rasterizer test_rasterizer(
-    .clk(clk), .trig(trig), 
+    .clk(clk), .trig(trig), .is_new_trig(is_new_trig),
     .h_address(h_address), .v_address(v_address),
-    .beamInTriangle(beamInTriangle)
+    .beamInTriangle(beamInTriangle), .done_rasterizing(done_rasterizing)
 );
 
 always #5 clk = ~clk;
@@ -18,9 +18,9 @@ initial begin
     trig.b.x = 'd240; trig.b.y = '0;
     trig.c.x = '0; trig.c.y = 'd240;
     trig.colour = 'h0A;
+    is_new_trig = 1;
     #40;
 
-    for(int i = 0; i < 307200; i++) #20;
     $finish;
 end
 endmodule

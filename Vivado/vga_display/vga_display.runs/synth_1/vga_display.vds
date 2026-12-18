@@ -1,0 +1,536 @@
+#-----------------------------------------------------------
+# Vivado v2025.2.1 (64-bit)
+# SW Build 6403652 on Thu Mar 19 19:48:24 GMT 2026
+# IP Build 6403511 on Thu Mar 19 12:41:45 MDT 2026
+# SharedData Build 6403650 on Thu Mar 19 14:02:13 MDT 2026
+# Start of session at: Wed Dec 16 11:31:09 2026
+# Process ID         : 18228
+# Current directory  : C:/Users/Sam/Documents/Projects/vga_gpu/Vivado/vga_display/vga_display.runs/synth_1
+# Command line       : vivado.exe -log vga_display.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source vga_display.tcl
+# Log file           : C:/Users/Sam/Documents/Projects/vga_gpu/Vivado/vga_display/vga_display.runs/synth_1/vga_display.vds
+# Journal file       : C:/Users/Sam/Documents/Projects/vga_gpu/Vivado/vga_display/vga_display.runs/synth_1\vivado.jou
+# Running On         : DESKTOP-VL0RUTQ
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19045
+# Processor Detail   : Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz
+# CPU Frequency      : 2208 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 8295 MB
+# Swap memory        : 8467 MB
+# Total Virtual      : 16762 MB
+# Available Virtual  : 3411 MB
+#-----------------------------------------------------------
+source vga_display.tcl -notrace
+create_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:07 . Memory (MB): peak = 539.461 ; gain = 224.406
+Command: read_checkpoint -auto_incremental -incremental C:/Users/Sam/Documents/Projects/vga_gpu/Vivado/vga_display/vga_display.srcs/utils_1/imports/synth_1/vga_display.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Sam/Documents/Projects/vga_gpu/Vivado/vga_display/vga_display.srcs/utils_1/imports/synth_1/vga_display.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top vga_display -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 26332
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1288.148 ; gain = 543.371
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'led', assumed default net type 'wire' [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/sync.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'vga_display' [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vga_display.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'vertex_out' [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vertex_out.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'uart' [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/uart.sv:1]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/uart.sv:35]
+INFO: [Synth 8-6155] done synthesizing module 'uart' (0#1) [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/uart.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'memory' [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/memory.sv:1]
+	Parameter DEPTH bound to: 32'sb00000000000000000000000000001110 
+	Parameter WORD bound to: 32'sb00000000000000000000000000001000 
+INFO: [Synth 8-6155] done synthesizing module 'memory' (0#1) [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/memory.sv:1]
+WARNING: [Synth 8-689] width (8) of port connection 'read_pointer' does not match port width (4) of module 'memory' [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vertex_out.sv:21]
+WARNING: [Synth 8-689] width (8) of port connection 'write_pointer' does not match port width (4) of module 'memory' [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vertex_out.sv:21]
+INFO: [Synth 8-6155] done synthesizing module 'vertex_out' (0#1) [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vertex_out.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'rasterizer' [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/rasterizer.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'sweeper' [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/sweeper.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'sweeper' (0#1) [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/sweeper.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'rasterizer' (0#1) [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/rasterizer.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'sync' [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/sync.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'sync' (0#1) [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/sync.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'memory__parameterized0' [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/memory.sv:1]
+	Parameter DEPTH bound to: 32'sb00000000000001001011000000000000 
+	Parameter WORD bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'memory__parameterized0' (0#1) [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/memory.sv:1]
+INFO: [Synth 8-226] default block is never used [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vga_display.sv:51]
+INFO: [Synth 8-6155] done synthesizing module 'vga_display' (0#1) [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vga_display.sv:1]
+WARNING: [Synth 8-7137] Register uart_counter_reg in module uart has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/uart.sv:37]
+WARNING: [Synth 8-7137] Register uart_byte_reg in module uart has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/uart.sv:45]
+WARNING: [Synth 8-7137] Register byte_out_reg in module uart has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/uart.sv:53]
+WARNING: [Synth 8-7137] Register read_done_reg in module vertex_out has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vertex_out.sv:40]
+WARNING: [Synth 8-7129] Port trig[a][x][15] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[a][x][14] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[a][x][13] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[a][x][12] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[a][x][11] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[a][x][10] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[a][y][15] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[a][y][14] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[a][y][13] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[a][y][12] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[a][y][11] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[a][y][10] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][x][15] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][x][14] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][x][13] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][x][12] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][x][11] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][x][10] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][y][15] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][y][14] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][y][13] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][y][12] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][y][11] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[b][y][10] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][x][15] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][x][14] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][x][13] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][x][12] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][x][11] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][x][10] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][y][15] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][y][14] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][y][13] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][y][12] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][y][11] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[c][y][10] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[colour][7] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[colour][6] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[colour][5] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[colour][4] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[colour][3] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[colour][2] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[colour][1] in module sweeper is either unconnected or has no load
+WARNING: [Synth 8-7129] Port trig[colour][0] in module sweeper is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1418.312 ; gain = 673.535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1418.312 ; gain = 673.535
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1418.312 ; gain = 673.535
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 1418.312 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Sam/Documents/Projects/vga_gpu/Vivado/vga_display.xdc]
+Finished Parsing XDC File [C:/Users/Sam/Documents/Projects/vga_gpu/Vivado/vga_display.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Sam/Documents/Projects/vga_gpu/Vivado/vga_display.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/vga_display_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/vga_display_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1490.504 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 1490.504 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 1490.504 ; gain = 745.727
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 1490.504 ; gain = 745.727
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:24 ; elapsed = 00:00:25 . Memory (MB): peak = 1490.504 ; gain = 745.727
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'uart_state_reg' in module 'uart'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                               00 | 00000000000000000000000000000000
+              START_UART |                               01 | 00000000000000000000000000000010
+                 IN_UART |                               10 | 00000000000000000000000000000001
+                END_UART |                               11 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'uart_state_reg' using encoding 'sequential' in module 'uart'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 1490.504 ; gain = 745.727
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   18 Bit       Adders := 7     
+	   2 Input   10 Bit       Adders := 5     
+	   2 Input    8 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 3     
++---Registers : 
+	               36 Bit    Registers := 4     
+	               16 Bit    Registers := 12    
+	               10 Bit    Registers := 7     
+	                8 Bit    Registers := 9     
+	                4 Bit    Registers := 3     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 5     
++---RAMs : 
+	            1200K Bit	(307200 X 4 bit)          RAMs := 1     
+	              112 Bit	(14 X 8 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   19 Bit        Muxes := 1     
+	  15 Input   16 Bit        Muxes := 6     
+	   2 Input   10 Bit        Muxes := 13    
+	   2 Input    9 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 2     
+	   4 Input    8 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 2     
+	   4 Input    1 Bit        Muxes := 4     
+	  15 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3936] Found unconnected internal register 'vertexBuffer/out_trig_reg[colour]' and it is trimmed from '8' to '4' bits. [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vertex_out.sv:83]
+WARNING: [Synth 8-3936] Found unconnected internal register 'vertexBuffer/trig_reg[colour]' and it is trimmed from '8' to '4' bits. [C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vertex_out.sv:62]
+DSP Report: Generating DSP p_0_out, operation Mode is: A*B.
+DSP Report: operator p_0_out is absorbed into DSP p_0_out.
+DSP Report: Generating DSP rasterizer_one/w_reg[0], operation Mode is: (PCIN+A*B)'.
+DSP Report: register rasterizer_one/w_reg[0] is absorbed into DSP rasterizer_one/w_reg[0].
+DSP Report: operator p_1_out is absorbed into DSP rasterizer_one/w_reg[0].
+DSP Report: operator p_0_out is absorbed into DSP rasterizer_one/w_reg[0].
+DSP Report: Generating DSP p_1_out, operation Mode is: (D'-A2)*B.
+DSP Report: register vertexBuffer/out_trig_reg[c][y] is absorbed into DSP p_1_out.
+DSP Report: register p_1_out is absorbed into DSP p_1_out.
+DSP Report: operator p_1_out is absorbed into DSP p_1_out.
+DSP Report: operator p_1_out is absorbed into DSP p_1_out.
+DSP Report: Generating DSP rasterizer_one/w_reg[1], operation Mode is: (PCIN+A*B)'.
+DSP Report: register rasterizer_one/w_reg[1] is absorbed into DSP rasterizer_one/w_reg[1].
+DSP Report: operator p_1_out is absorbed into DSP rasterizer_one/w_reg[1].
+DSP Report: operator p_0_out is absorbed into DSP rasterizer_one/w_reg[1].
+DSP Report: Generating DSP p_1_out, operation Mode is: (D'-A2)*B.
+DSP Report: register vertexBuffer/out_trig_reg[a][y] is absorbed into DSP p_1_out.
+DSP Report: register p_1_out is absorbed into DSP p_1_out.
+DSP Report: operator p_1_out is absorbed into DSP p_1_out.
+DSP Report: operator p_1_out is absorbed into DSP p_1_out.
+DSP Report: Generating DSP rasterizer_one/w_reg[2], operation Mode is: (PCIN+(D'-A2)*B)'.
+DSP Report: register vertexBuffer/out_trig_reg[b][x] is absorbed into DSP rasterizer_one/w_reg[2].
+DSP Report: register rasterizer_one/w_reg[2] is absorbed into DSP rasterizer_one/w_reg[2].
+DSP Report: register rasterizer_one/w_reg[2] is absorbed into DSP rasterizer_one/w_reg[2].
+DSP Report: operator p_1_out is absorbed into DSP rasterizer_one/w_reg[2].
+DSP Report: operator p_1_out is absorbed into DSP rasterizer_one/w_reg[2].
+DSP Report: operator p_1_out is absorbed into DSP rasterizer_one/w_reg[2].
+DSP Report: Generating DSP rasterizer_one/d1, operation Mode is: A*B.
+DSP Report: operator rasterizer_one/d1 is absorbed into DSP rasterizer_one/d1.
+DSP Report: Generating DSP rasterizer_one/d_reg, operation Mode is: (PCIN+(D'-A2)*B)'.
+DSP Report: register vertexBuffer/out_trig_reg[a][y] is absorbed into DSP rasterizer_one/d_reg.
+DSP Report: register rasterizer_one/d_reg is absorbed into DSP rasterizer_one/d_reg.
+DSP Report: register rasterizer_one/d_reg is absorbed into DSP rasterizer_one/d_reg.
+DSP Report: operator rasterizer_one/d0 is absorbed into DSP rasterizer_one/d_reg.
+DSP Report: operator rasterizer_one/d1 is absorbed into DSP rasterizer_one/d_reg.
+DSP Report: operator rasterizer_one/d2 is absorbed into DSP rasterizer_one/d_reg.
+DSP Report: Generating DSP frame_write, operation Mode is: C'+A''*(B:0x280).
+DSP Report: register rasterizer_one/sweeper/ycount_reg is absorbed into DSP frame_write.
+DSP Report: register rasterizer_one/v_address_reg is absorbed into DSP frame_write.
+DSP Report: register rasterizer_one/h_address_reg is absorbed into DSP frame_write.
+DSP Report: operator frame_write is absorbed into DSP frame_write.
+DSP Report: operator frame_write0 is absorbed into DSP frame_write.
+DSP Report: Generating DSP frame_read2, operation Mode is: C+A*(B:0x280).
+DSP Report: operator frame_read2 is absorbed into DSP frame_read2.
+DSP Report: operator frame_read3 is absorbed into DSP frame_read2.
+DSP Report: Generating DSP frame_read0, operation Mode is: C+A*(B:0x280).
+DSP Report: operator frame_read0 is absorbed into DSP frame_read0.
+DSP Report: operator frame_read3 is absorbed into DSP frame_read0.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_1) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_1__0) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_1__1) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_1__2) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2__0) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2__1) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2__2) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2__3) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2__4) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2__5) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2__6) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_1__3) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_1__4) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_1__5) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_1__6) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2__7) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2__8) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2__9) is unused and will be removed from module vga_display.
+WARNING: [Synth 8-3332] Sequential element (frameBuffer/data_reg_mux_sel_a_pos_2__10) is unused and will be removed from module vga_display.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 1490.504 ; gain = 745.727
+---------------------------------------------------------------------------------
+ Sort Area is  p_1_out_5 : 0 0 : 2637 5417 : Used 1 time 0
+ Sort Area is  p_1_out_5 : 0 1 : 2780 5417 : Used 1 time 0
+ Sort Area is  p_1_out_3 : 0 0 : 2637 5258 : Used 1 time 0
+ Sort Area is  p_1_out_3 : 0 1 : 2621 5258 : Used 1 time 0
+ Sort Area is  rasterizer_one/d1_7 : 0 0 : 2478 5258 : Used 1 time 0
+ Sort Area is  rasterizer_one/d1_7 : 0 1 : 2780 5258 : Used 1 time 0
+ Sort Area is  p_0_out_0 : 0 0 : 2478 5099 : Used 1 time 0
+ Sort Area is  p_0_out_0 : 0 1 : 2621 5099 : Used 1 time 0
+ Sort Area is  frame_write_8 : 0 0 : 145 145 : Used 1 time 0
+ Sort Area is  frame_read0_a : 0 0 : 115 115 : Used 1 time 0
+ Sort Area is  frame_read2_c : 0 0 : 115 115 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object           | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|vga_display | frameBuffer/data_reg | 300 K x 4(READ_FIRST)  | W |   | 300 K x 4(WRITE_FIRST) |   | R | Port A and B     | 0      | 40     | 
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------+------------------------------------+-----------+----------------------+-------------+
+|Module Name | RTL Object                         | Inference | Size (Depth x Width) | Primitives  | 
++------------+------------------------------------+-----------+----------------------+-------------+
+|vga_display | vertexBuffer/vertexBuffer/data_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++------------+------------------------------------+-----------+----------------------+-------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping       | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|rasterizer  | A*B               | 18     | 18     | -      | -      | 36     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|rasterizer  | (PCIN+A*B)'       | 18     | 18     | -      | -      | 36     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|vga_display | (D'-A2)*B         | 17     | 18     | -      | 16     | 36     | 1    | 0    | -    | 1    | 0     | 0    | 0    | 
+|rasterizer  | (PCIN+A*B)'       | 18     | 18     | -      | -      | 36     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|vga_display | (D'-A2)*B         | 17     | 18     | -      | 16     | 36     | 1    | 0    | -    | 1    | 0     | 0    | 0    | 
+|vga_display | (PCIN+(D'-A2)*B)' | 17     | 18     | -      | 16     | 36     | 1    | 0    | -    | 1    | 0     | 0    | 1    | 
+|rasterizer  | A*B               | 18     | 18     | -      | -      | 36     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vga_display | (PCIN+(D'-A2)*B)' | 17     | 18     | -      | 16     | 36     | 1    | 0    | -    | 1    | 0     | 0    | 1    | 
+|vga_display | C'+A''*(B:0x280)  | 10     | 10     | 10     | -      | 19     | 2    | 0    | 1    | -    | -     | 0    | 0    | 
+|vga_display | C+A*(B:0x280)     | 10     | 10     | 10     | -      | 20     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|vga_display | C+A*(B:0x280)     | 10     | 10     | 10     | -      | 19     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++------------+-------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:44 ; elapsed = 00:00:46 . Memory (MB): peak = 1679.559 ; gain = 934.781
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:47 ; elapsed = 00:00:49 . Memory (MB): peak = 1729.793 ; gain = 985.016
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object           | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|vga_display | frameBuffer/data_reg | 300 K x 4(READ_FIRST)  | W |   | 300 K x 4(WRITE_FIRST) |   | R | Port A and B     | 0      | 40     | 
++------------+----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++------------+------------------------------------+-----------+----------------------+-------------+
+|Module Name | RTL Object                         | Inference | Size (Depth x Width) | Primitives  | 
++------------+------------------------------------+-----------+----------------------+-------------+
+|vga_display | vertexBuffer/vertexBuffer/data_reg | Implied   | 16 x 8               | RAM32M x 2  | 
++------------+------------------------------------+-----------+----------------------+-------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_1_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_1_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_1_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_1_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_3_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_3_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_3_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_3_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_5_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_5_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_5_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_5_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_7_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_7_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_7_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_7_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_9_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_9_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_9_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance frameBuffer/data_reg_9_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1730.551 ; gain = 985.773
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 1950.586 ; gain = 1205.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:56 ; elapsed = 00:00:58 . Memory (MB): peak = 1950.586 ; gain = 1205.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:57 ; elapsed = 00:00:58 . Memory (MB): peak = 1950.586 ; gain = 1205.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:57 ; elapsed = 00:00:58 . Memory (MB): peak = 1950.586 ; gain = 1205.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:57 ; elapsed = 00:00:58 . Memory (MB): peak = 1951.598 ; gain = 1206.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:57 ; elapsed = 00:00:58 . Memory (MB): peak = 1951.598 ; gain = 1206.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping     | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|rasterizer  | A*B             | 30     | 18     | -      | -      | 36     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vga_display | D'-A'*B         | 30     | 18     | -      | 25     | 0      | 1    | 0    | -    | 1    | 0     | 0    | 0    | 
+|vga_display | D'-A'*B         | 30     | 18     | -      | 25     | 0      | 1    | 0    | -    | 1    | 0     | 0    | 0    | 
+|vga_display | C'+A''*B        | 10     | 10     | 10     | -      | 19     | 2    | 0    | 1    | -    | -     | 0    | 0    | 
+|vga_display | C+A*B           | 10     | 10     | 10     | -      | 20     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|vga_display | C+A*B           | 10     | 10     | 10     | -      | 19     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|rasterizer  | (PCIN+A*B)'     | 30     | 18     | -      | -      | 36     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|rasterizer  | (PCIN+A*B)'     | 30     | 18     | -      | -      | 36     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|vga_display | (PCIN+D'-A'*B)' | 30     | 18     | -      | 25     | 36     | 1    | 0    | -    | 1    | 0     | 0    | 1    | 
+|rasterizer  | A*B             | 30     | 18     | -      | -      | 36     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|vga_display | (PCIN+D'-A'*B)' | 30     | 18     | -      | 25     | 36     | 1    | 0    | -    | 1    | 0     | 0    | 1    | 
++------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |    59|
+|3     |DSP48E1  |    11|
+|9     |LUT1     |    29|
+|10    |LUT2     |   100|
+|11    |LUT3     |    42|
+|12    |LUT4     |   177|
+|13    |LUT5     |    47|
+|14    |LUT6     |   119|
+|15    |MUXF7    |     4|
+|16    |RAM32M   |     1|
+|17    |RAM32X1D |     2|
+|18    |RAMB36E1 |    40|
+|20    |FDCE     |    52|
+|21    |FDRE     |   258|
+|22    |IBUF     |     3|
+|23    |OBUF     |    14|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:57 ; elapsed = 00:00:58 . Memory (MB): peak = 1951.598 ; gain = 1206.820
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 22 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:42 ; elapsed = 00:00:56 . Memory (MB): peak = 1951.598 ; gain = 1134.629
+Synthesis Optimization Complete : Time (s): cpu = 00:00:57 ; elapsed = 00:00:59 . Memory (MB): peak = 1951.598 ; gain = 1206.820
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.046 . Memory (MB): peak = 1957.547 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 117 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1958.566 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 3 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 1 instance 
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 2 instances
+
+Synth Design complete | Checksum: 742a9b52
+INFO: [Common 17-83] Releasing license: Synthesis
+62 Infos, 72 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:03 ; elapsed = 00:01:08 . Memory (MB): peak = 1958.566 ; gain = 1412.906
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1958.566 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Sam/Documents/Projects/vga_gpu/Vivado/vga_display/vga_display.runs/synth_1/vga_display.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file vga_display_utilization_synth.rpt -pb vga_display_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec 16 11:32:28 2026...

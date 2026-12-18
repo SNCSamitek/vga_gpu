@@ -2,7 +2,8 @@
 2020.2
 Mar 19 2026
 19:50:51
-C:/Users/Sam/Documents/Projects/vga_gpu/rtl/rasterizer.sv,1797287942,systemVerilog,,C:/Users/Sam/Documents/Projects/vga_gpu/tb/rasterizer_tb.sv,,rasterizer,,,,,,,,
-C:/Users/Sam/Documents/Projects/vga_gpu/rtl/sweeper.sv,1797288435,systemVerilog,,C:/Users/Sam/Documents/Projects/vga_gpu/rtl/rasterizer.sv,,sweeper,,,,,,,,
-C:/Users/Sam/Documents/Projects/vga_gpu/rtl/types_pkg.sv,1797287501,systemVerilog,C:/Users/Sam/Documents/Projects/vga_gpu/rtl/rasterizer.sv;C:/Users/Sam/Documents/Projects/vga_gpu/rtl/sweeper.sv;C:/Users/Sam/Documents/Projects/vga_gpu/tb/rasterizer_tb.sv,C:/Users/Sam/Documents/Projects/vga_gpu/rtl/sweeper.sv,,types_pkg,,,,,,,,
-C:/Users/Sam/Documents/Projects/vga_gpu/tb/rasterizer_tb.sv,1797288083,systemVerilog,,,,rasterizer_tb,,,,,,,,
+C:/Users/Sam/Documents/Projects/vga_gpu/rtl/memory.sv,1797449379,systemVerilog,,C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vertex_out.sv,,memory,,,,,,,,
+C:/Users/Sam/Documents/Projects/vga_gpu/rtl/types_pkg.sv,1797287501,systemVerilog,C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vertex_out.sv;C:/Users/Sam/Documents/Projects/vga_gpu/tb/vertex_out_tb.sv,C:/Users/Sam/Documents/Projects/vga_gpu/rtl/uart.sv,,types_pkg,,,,,,,,
+C:/Users/Sam/Documents/Projects/vga_gpu/rtl/uart.sv,1796871065,systemVerilog,,C:/Users/Sam/Documents/Projects/vga_gpu/rtl/memory.sv,,uart,,,,,,,,
+C:/Users/Sam/Documents/Projects/vga_gpu/rtl/vertex_out.sv,1797535581,systemVerilog,,C:/Users/Sam/Documents/Projects/vga_gpu/tb/vertex_out_tb.sv,,vertex_out,,,,,,,,
+C:/Users/Sam/Documents/Projects/vga_gpu/tb/vertex_out_tb.sv,1797635714,systemVerilog,,,,vertex_out_tb,,,,,,,,

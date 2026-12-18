@@ -2,4 +2,5 @@ python/__pycache__/*
 python/.venv/*
 
 Vivado/MemoryDisplayUnit
+Vivado/vga_test
 sim/*

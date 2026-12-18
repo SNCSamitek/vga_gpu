@@ -1,8 +1,9 @@
 module sweeper import types_pkg::*;
 (
-    input logic clk,
+    input logic clk, is_new_trig,
     input triangle_t trig,
-    output logic[9:0] xcount = '0, ycount = '0
+    output logic[9:0] xcount = '0, ycount = '0,
+    output logic done_sweeping = 1
 );
 
 function automatic logic[9:0] maxOrMin3(
@@ -27,10 +28,20 @@ always_comb begin
 end
 
 always_ff @(posedge clk) begin
-    xcount <= xcount + 1;
-    if(xcount >= X_MAX) begin 
-        xcount <= X_MIN; ycount <= ycount + 1; 
-        if(ycount >= Y_MAX) ycount <= Y_MIN;
+    if(is_new_trig) begin
+        done_sweeping <= 0;
+        xcount <= X_MIN;
+        ycount <= Y_MIN; 
+    end
+    else if(!done_sweeping) begin
+        xcount <= xcount + 1;
+        if(xcount >= X_MAX) begin 
+            xcount <= X_MIN; ycount <= ycount + 1; 
+            if(ycount >= Y_MAX) begin 
+                ycount <= Y_MIN;
+                done_sweeping <= 1;
+            end
+        end
     end
 end
 endmodule
